@@ -1,4 +1,5 @@
 #include <stdint.h>
+#include <stdio.h>
 
 uint32_t reverse_bits(uint32_t x)
 {
@@ -21,5 +22,7 @@ uint32_t swap_endian(uint32_t x)
 
 int main()
 {
+    printf("reverse_bits(1) = 0x%x\n", reverse_bits(1));
+    printf("swap_endian(0x12345678) = 0x%x\n", swap_endian(0x12345678));
     return 0;
 }

@@ -1,4 +1,5 @@
 #include <stdint.h>
+#include <stdio.h>
 
 uint8_t count_set_bits(uint32_t x)
 {
@@ -24,5 +25,7 @@ uint8_t count_set_bits_lut(uint32_t x)
 
 int main()
 {
+    printf("count_set_bits_lut(0xFF)  = %d\n", count_set_bits_lut(0xFF));
+    printf("count_set_bits_(0xFF)  = %d\n", count_set_bits(0xFF));
     return 0;
 }

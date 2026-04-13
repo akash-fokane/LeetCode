@@ -1,3 +1,6 @@
+#include <stdio.h>
+#include <string.h>
+
 void reverse_range(char *str, int l, int r)
 {
     while (l < r)
@@ -32,5 +35,8 @@ void reverse_words(char *str)
 
 int main()
 {
+    char str[] = "reverse order of words of this string";
+    reverse_words(str);
+    printf("reverse_words = %s\n", str);
     return 0;
 }

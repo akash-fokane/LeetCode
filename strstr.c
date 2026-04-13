@@ -1,4 +1,5 @@
 #include <stddef.h>
+#include <stdio.h>
 
 char *my_strstr(const char *haystack, const char *needle)
 {
@@ -31,5 +32,6 @@ char *my_strstr(const char *haystack, const char *needle)
 
 int main()
 {
+    printf("my_strstr(the needle in haystack,needle) = %s\n", my_strstr("the needle in haystack", "needle"));
     return 0;
 }

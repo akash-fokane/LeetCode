@@ -1,3 +1,5 @@
+#include <stdio.h>
+
 int my_atoi(const char *str)
 {
     if (!str)
@@ -28,5 +30,8 @@ int my_atoi(const char *str)
 
 int main()
 {
+    printf("my_atoi(01)  = %d\n", my_atoi("01"));
+    printf("my_atoi(    105)  = %d\n", my_atoi("     105"));
+    printf("my_atoi(   -209)  = %d\n", my_atoi("     -209"));
     return 0;
 }

@@ -1,3 +1,5 @@
+#include <stdio.h>
+
 int my_strcmp(const char *str1, const char *str2)
 {
     if (!str1 || !str2)
@@ -17,5 +19,6 @@ int my_strcmp(const char *str1, const char *str2)
 
 int main()
 {
+    printf("strcmp(hello,hellow) = %d\n", my_strcmp("hello", "hellow"));
     return 0;
 }
